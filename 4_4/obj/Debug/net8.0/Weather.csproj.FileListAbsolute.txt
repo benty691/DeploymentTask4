@@ -1,0 +1,14 @@
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\bin\Debug\net8.0\Weather.exe
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\bin\Debug\net8.0\Weather.deps.json
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\bin\Debug\net8.0\Weather.runtimeconfig.json
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\bin\Debug\net8.0\Weather.dll
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\bin\Debug\net8.0\Weather.pdb
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\obj\Debug\net8.0\Weather.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\obj\Debug\net8.0\Weather.AssemblyInfoInputs.cache
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\obj\Debug\net8.0\Weather.AssemblyInfo.cs
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\obj\Debug\net8.0\Weather.csproj.CoreCompileInputs.cache
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\obj\Debug\net8.0\Weather.dll
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\obj\Debug\net8.0\refint\Weather.dll
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\obj\Debug\net8.0\Weather.pdb
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\obj\Debug\net8.0\Weather.genruntimeconfig.cache
+C:\Users\Dale Bent\Documents\GitHub\DeploymentTask4\4_4\obj\Debug\net8.0\ref\Weather.dll
